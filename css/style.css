@@ -1,0 +1,156 @@
+/* css/style.css */
+:root {
+  --bg: #ffffff;
+  --text: #333333;
+  --header-bg: #bc59e4;
+  --header-text: #ffffff;
+  --card-bg: #f9f9f9;
+  --border: #e0e0e0;
+  --btn-primary: #2575fc;
+  --btn-hover: #1a67e0;
+  --btn-danger: #e53935;
+  --shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+[data-theme="dark"] {
+ --bg: #121212;
+  --text: #ffffff;
+  --card-bg: #1e1e1e;
+  --border: #444;
+  --btn-primary: #6a11cb;
+  --btn-hover: #5a0fb0;
+    --header-bg: #bc59e4;
+  --header-text: #ffffff;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.header {
+  background: var(--header-bg);
+  color: var(--header-text);
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.form-box {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: var(--btn-primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: var(--btn-hover);
+}
+
+.btn-danger {
+  background: var(--btn-danger);
+}
+
+.btn-danger:hover {
+  background: #c62828;
+}
+
+.link {
+  display: block;
+  text-align: center;
+  margin-top: 16px;
+  color: var(--btn-primary);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.message {
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.message.success {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.message.error {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--btn-primary);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow);
+}
+
